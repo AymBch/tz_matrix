@@ -1,6 +1,6 @@
 name: tz_matrix
 description: Runs your Dart or Flutter tests once per time zone and reports which tests fail only in some zones, such as around daylight saving changes.
-version: 0.1.0
+version: 0.1.1
 repository: https://github.com/AymBch/tz_matrix
 issue_tracker: https://github.com/AymBch/tz_matrix/issues
 topics:

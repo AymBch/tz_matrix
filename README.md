@@ -2,6 +2,8 @@
 
 Tests that pass on your machine can fail in another time zone, for example around a daylight saving change. `tz_matrix` runs your existing tests once per time zone and lists the tests that fail only in some zones.
 
+![dart test passes, then tz_matrix runs the same tests in six time zones and finds one that fails only in Europe/Paris.](https://raw.githubusercontent.com/AymBch/tz_matrix/main/doc/demo.gif)
+
 ## Install
 
 ```sh
